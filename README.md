@@ -1,36 +1,39 @@
 # Hi, I'm Suma Chinta
 
-**Neuroscientist × ML Engineer** building production-ready deep learning pipelines for physiological signals.
+**Computational neuroscientist** building data-driven models that link neural population activity to behavior.
 
-PhD in Computational Neuroscience (Purdue) + industry experience classifying disease states from neural recordings at [CytoTronics](https://cytotronics.com).    
-Now targeting roles in wearables, neurotech, and pharma AI where signal processing meets real-world health impact.
-
----
-
-## Tech Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![MNE](https://img.shields.io/badge/MNE--Python-00A896?style=flat&logoColor=white)
-
-**Biosignals:** EEG · EMG · LFP · Spike trains · MEA · ECG/PPG  
-**Models:** CNNs · RNNs · Transformers · XGBoost · Linear decoders  
-**Methods:** Cross-subject generalization · Contrastive learning · Domain adaptation · Self-supervised learning
-
+PhD in Neuroscience (Purdue University) on how neural circuits turn sensation into action. Now a Research Scientist at the University of Bremen, modeling communication between brain areas with latent-variable and spectral methods. Previously built ML pipelines for high-density neural recordings at CytoTronics.
 
 ---
+
+## Research interests
+
+- Sensorimotor transformations in subcortical circuits
+- Latent population dynamics and inter-areal communication
+- Models that link neural activity to natural behavior
+- Robust machine learning for physiological signals
+
+## Selected work
+
+- **Neural mechanisms for the localization of unexpected external motion** · *Nature Communications* (2023) · [paper](https://doi.org/10.1038/s41467-023-41755-z)
+- **Whisking and locomotion are jointly represented in superior colliculus neurons** · *PLoS Biology* (2025) · [paper](https://doi.org/10.1371/journal.pbio.3003087) · [code](https://zenodo.org/records/14790606) · [data](https://zenodo.org/records/11165413)
+- **Stimulus selection enhances value-modulated somatosensory processing in the superior colliculus** · *PLoS Biology* (2025) · [paper](https://doi.org/10.1371/journal.pbio.3003057)
+
+## Toolkit
+
+**Neural data modeling:** GLMs · Encoding and decoding models · latent variable models · HMMs · LFP spectral analysis and coherence  
+**Machine learning:** PyTorch · CNNs · Transformers · Self-supervised learning · Cross-subject generalization  
+**Data:** Spikes · LFP · Calcium and voltage imaging · EEG · EMG · Behavior tracking
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![MNE-Python](https://img.shields.io/badge/MNE--Python-367C7A)
 
 ## Connect
 
-[![Website](https://img.shields.io/badge/Website-sumachinta.github.io-blue?style=flat)](https://sumachinta.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-suma--chinta-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/suma-chinta)
-[![ORCID](https://img.shields.io/badge/ORCID-0000--0003--0272--1015-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0000-0003-0272-1015)
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sumachinta&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub Stats" />
-</p>
+[![Website](https://img.shields.io/badge/Website-sumachinta.github.io-1f6feb)](https://sumachinta.github.io)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-profile-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=nAaL1HYAAAAJ&hl=en&oi=ao)
+[![ORCID](https://img.shields.io/badge/ORCID-0000--0003--0272--1015-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0003-0272-1015)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-suma--chinta-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suma-chinta)
