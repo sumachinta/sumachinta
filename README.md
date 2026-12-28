@@ -2,7 +2,7 @@
 
 **Computational neuroscientist** building data-driven models that link neural population activity to behavior.
 
-PhD in Neuroscience (Purdue University) on how neural circuits turn sensation into action. Now a Research Scientist at the University of Bremen, modeling communication between brain areas with latent-variable and spectral methods. Previously built ML pipelines for high-density neural recordings at CytoTronics.
+PhD in Neuroscience on how neural circuits turn sensation into action. Now a Research Scientist at the University of Bremen, modeling communication between brain areas with latent-variable and spectral methods. Previously built ML pipelines for high-density neural recordings at [CytoTronics](https://cytotronics.com/).
 
 ---
 
